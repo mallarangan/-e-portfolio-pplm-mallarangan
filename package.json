@@ -1,0 +1,16 @@
+{
+  "name": "e-portofolio-ppl",
+  "version": "1.0.0",
+  "private": true,
+  "description": "E-Portofolio Praktik Pengalaman Lapangan Mandiri Pendidikan Profesi Guru",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "build": "node build.js"
+  },
+  "dependencies": {
+    "@netlify/blobs": "^11.1.6"
+  },
+  "keywords": ["ppl", "portofolio", "pendidikan", "guru"],
+  "license": "MIT"
+}
